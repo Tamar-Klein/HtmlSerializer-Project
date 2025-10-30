@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HtmlSerializer", "HtmlSerializer\HtmlSerializer.csproj", "{92D1815B-F65B-491A-8F3C-4A8FD99CF48D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{07216DC8-4AE2-4AE6-AC08-7A3941B8F6A8}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{92D1815B-F65B-491A-8F3C-4A8FD99CF48D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92D1815B-F65B-491A-8F3C-4A8FD99CF48D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92D1815B-F65B-491A-8F3C-4A8FD99CF48D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92D1815B-F65B-491A-8F3C-4A8FD99CF48D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3F1AEE6-19E8-4927-A8C4-01D2B65FE3E1}
+	EndGlobalSection
+EndGlobal
